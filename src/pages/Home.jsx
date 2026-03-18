@@ -11,6 +11,8 @@ export default function Home() {
           Best products for you.
         </p>
 
+        <p className="font-bold">01602-917867</p>
+
         <button className="mt-6 px-6 py-3 bg-black hover:bg-blue-800 text-white rounded-lg ">
           Shop Now
         </button>
